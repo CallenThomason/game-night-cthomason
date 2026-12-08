@@ -4,5 +4,5 @@ Question: One refresh the Header renders first, then the PlayOne component rende
 Game Night
 - 12/7/2026
 - This was the intro project to Next Js. We learned how to make componenets and seperate pages. Also used using statements like useEffect and useState. It combined Html and Javascript into one streamline process. 
-- Peer Reviewer: 
-- Review: 
+- Peer Reviewer: Zionn Showers
+- Review: Website seems to run good. Buttons add up and reset. Console logging seems to be good. Very nice rules page.
